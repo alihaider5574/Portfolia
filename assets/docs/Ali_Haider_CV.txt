@@ -1,0 +1,33 @@
+ALI HAIDER
+React Developer | FastAPI Backend Developer
+Lahore, Pakistan  |  +92 303 3050216  |  haider3056216@gmail.com  |  linkedin.com/in/ali-haider-4891823
+
+PROFESSIONAL SUMMARY
+Software Engineering graduate with hands-on full-stack experience building React + FastAPI applications, including Sitara Pizza & Fried Chicks, a complete fast-food ordering platform with React frontend, FastAPI backend, and Supabase database/auth. Comfortable across the stack: component-driven, responsive interfaces on the frontend and REST API design, request/response models, and server-side business logic on the backend. Strong grounding in Object-Oriented Programming, Git-based version control, and API testing with Postman. Experienced leading small development teams through full project lifecycles, from API design to UI integration.
+
+TECHNICAL SKILLS
+- Frontend (React Ecosystem): React Native, React (component-based UI, hooks, state management), HTML5, CSS3, Bootstrap, Responsive Design
+- Backend: FastAPI, Python, RESTful API Design, Object-Oriented Programming (OOP)
+- Automation & Integration: n8n Workflow Automation, REST API Integration, Postman (API testing & debugging)
+- Tools & Platforms: Visual Studio Code, Android Studio, Git, GitHub, npm
+
+EXPERIENCE
+Full Stack Developer — Sitara Pizza & Fried Chicks (Personal Project) | 2025 – 2026
+- Designed and built a full-stack fast-food ordering website end-to-end: React 18 (Vite, TailwindCSS, Framer Motion) frontend and FastAPI (Python, Pydantic v2) backend.
+- Architected the database and auth layer on Supabase (Postgres, Row Level Security, Realtime) covering menu browsing, cart, checkout, order tracking, and an admin dashboard.
+- Built REST endpoints for pricing, order placement, and promo validation with server-side price calculation and JWT-based auth verification.
+
+Team Lead — University Capstone Projects | 2024 – 2025
+- Led a cross-functional development team building React Native and full-stack web applications, assigning tasks and coordinating sprints to hit delivery deadlines.
+
+KEY PROJECTS
+Sitara Pizza & Fried Chicks — Full-Stack Fast-Food Ordering Website
+- Tech Stack: React 18, Vite, TailwindCSS, Framer Motion, FastAPI, Supabase (Postgres, Auth, Realtime)
+- End-to-end build: menu/cart/checkout UI, FastAPI order and pricing endpoints, Supabase schema with RLS, and live order tracking.
+
+PetCarePlanet — Full Stack Web Application
+- Tech Stack: Vue.js, Laravel, MongoDB, Postman, Git, GitHub
+
+EDUCATION
+BS Software Engineering — University of Central Punjab | 2022 – 2026
+FSc Pre-Engineering — Punjab Group of Colleges | 2019 – 2021
